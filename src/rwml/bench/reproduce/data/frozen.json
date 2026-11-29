@@ -1,0 +1,106 @@
+{
+ "styles": [
+  "R_tgt",
+  "S_epoch",
+  "S_instance",
+  "Trim"
+ ],
+ "arms": {
+  "twin": {
+   "hidden": 24,
+   "lr": 0.002982753918930202,
+   "dropout": 0.2,
+   "ce": 75,
+   "inp": "diff",
+   "w": "P"
+  },
+  "C4": {
+   "hidden": 24,
+   "lr": 0.002982753918930202,
+   "dropout": 0.2,
+   "ce": 75,
+   "inp": "diff",
+   "w": "P",
+   "rate": 0.03,
+   "rw_epoch": 50
+  },
+  "huber": {
+   "hidden": 24,
+   "lr": 0.002982753918930202,
+   "dropout": 0.2,
+   "ce": 75,
+   "inp": "diff",
+   "w": "P",
+   "rw_epoch": 50
+  },
+  "trimC4": {
+   "hidden": 24,
+   "lr": 0.002982753918930202,
+   "dropout": 0.2,
+   "ce": 75,
+   "inp": "diff",
+   "w": "P",
+   "rw_epoch": 50
+  },
+  "E1": {
+   "hidden": 24,
+   "lr": 0.002982753918930202,
+   "dropout": 0.2,
+   "ce": 75,
+   "inp": "diff",
+   "w": "P"
+  },
+  "R_tgt": {
+   "hidden": 24,
+   "lr": 0.002982753918930202,
+   "dropout": 0.2,
+   "ce": 75,
+   "inp": "diff",
+   "w": "P",
+   "rate": 0.1,
+   "rw_epoch": 50
+  },
+  "S_epoch": {
+   "hidden": 24,
+   "lr": 0.002982753918930202,
+   "dropout": 0.2,
+   "ce": 75,
+   "inp": "diff",
+   "w": "P",
+   "rate": 0.1,
+   "rw_epoch": 25
+  },
+  "S_instance": {
+   "hidden": 24,
+   "lr": 0.002982753918930202,
+   "dropout": 0.2,
+   "ce": 75,
+   "inp": "diff",
+   "w": "P",
+   "rate": 0.1,
+   "rw_epoch": 50
+  },
+  "Trim": {
+   "hidden": 24,
+   "lr": 0.002982753918930202,
+   "dropout": 0.2,
+   "ce": 75,
+   "inp": "diff",
+   "w": "P",
+   "kt": 2.5,
+   "rw_epoch": 25
+  }
+ },
+ "ci": {
+  "twin": 22,
+  "C4": 1,
+  "huber": 22,
+  "trimC4": 22,
+  "E1": 22,
+  "R_tgt": 4,
+  "S_epoch": 3,
+  "S_instance": 4,
+  "Trim": 0
+ },
+ "all_styles_complete": true
+}

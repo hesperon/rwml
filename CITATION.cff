@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper of the method you use."
+title: "rwml: read-write machine learning"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Baghoussi
+    given-names: Yassine
+  - name: "Hesperon AI"
+repository-code: "https://github.com/hesperon/rwml"
+url: "https://hesperon.com"
+references:
+  - type: article
+    title: "Corrector LSTM: built-in training data correction for improved time-series forecasting"
+    authors:
+      - family-names: Baghoussi
+        given-names: Yassine
+      - family-names: Soares
+        given-names: Carlos
+      - family-names: Mendes-Moreira
+        given-names: João
+    journal: "Neural Computing and Applications"
+    volume: 36
+    start: 16213
+    end: 16231
+    year: 2024
+    doi: 10.1007/s00521-024-09962-x
+  - type: conference-paper
+    title: "Read-write LSTM: A Novel Approach Integrating Backpropagation to Data in LSTM"
+    authors:
+      - family-names: Baghoussi
+        given-names: Yassine
+      - family-names: Soares
+        given-names: Carlos
+      - family-names: Mendes-Moreira
+        given-names: João
+    collection-title: "2025 IEEE International Conference on Data Mining (ICDM)"
+    year: 2025
+    doi: 10.1109/ICDM65498.2025.00012
+  - type: article
+    title: "Kernel Corrector LSTM"
+    authors:
+      - family-names: Tuna
+        given-names: Rodrigo
+      - family-names: Baghoussi
+        given-names: Yassine
+      - family-names: Soares
+        given-names: Carlos
+      - family-names: Mendes-Moreira
+        given-names: João
+    journal: "arXiv preprint arXiv:2404.18273"
+    year: 2024
+    url: "https://arxiv.org/abs/2404.18273"
+  - type: conference-paper
+    title: "Pastprop-RNN: improved predictions of the future by correcting the past"
+    authors:
+      - family-names: Baptista
+        given-names: A.
+      - family-names: Baghoussi
+        given-names: Yassine
+      - family-names: Soares
+        given-names: Carlos
+      - family-names: Mendes-Moreira
+        given-names: João
+      - family-names: Arantes
+        given-names: M.
+    collection-title: "MiLeTS '20, 6th KDD Workshop on Mining and Learning from Time Series"
+    year: 2020
+    url: "https://arxiv.org/abs/2106.13881"

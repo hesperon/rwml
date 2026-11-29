@@ -1,0 +1,23 @@
+{
+ "rwml-results-2026-11-26": {
+  "file": "rwml-results-2026-11-26.tar.gz",
+  "bytes": 556852233,
+  "sha256": "d4d517ad08c72a19ad3104bf87e4194354170ceeb03b47f14da05ee07f83bd8d",
+  "stages": [
+   "stageA",
+   "stageB",
+   "stageB2",
+   "stageC",
+   "stageC_ida2024"
+  ],
+  "runs": {
+   "stageA": 444,
+   "stageB": 84039,
+   "stageB2": 42183,
+   "stageC": 133623,
+   "stageC_ida2024": 441
+  },
+  "url": null,
+  "created": "2026-11-26T18:02:39Z"
+ }
+}

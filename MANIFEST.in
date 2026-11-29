@@ -1,0 +1,9 @@
+# The source distribution holds the package, its tests and examples, and the user documentation.
+include CHANGELOG.md CITATION.cff README.md LICENSE requirements-release.txt CONTRIBUTING.md SECURITY.md docs/README.md
+recursive-include tests/data *.npz
+recursive-include examples *.py
+include docs/parameters.md docs/tutorial.md docs/tutorial_faulty_meter.png docs/choosing_an_estimator.md docs/release_notes_1.0.md
+recursive-include docs *.md *.png
+prune scripts
+exclude tests/test_bench_runner.py
+global-exclude *.bak_pre* *.pyc __pycache__

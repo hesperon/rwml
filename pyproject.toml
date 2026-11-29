@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rwml"
+version = "1.0.0"
+description = "Read-Write Machine Learning: models that change their weights and their training data together, in one training run"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+keywords = ["time series", "forecasting", "LSTM", "read-write machine learning", "pytorch", "robust training",
+            "data quality", "anomalies", "sensor data"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.10"
+authors = [{ name = "Yassine Baghoussi" }]
+dependencies = ["torch>=2.0", "numpy"]
+
+[project.urls]
+Homepage = "https://hesperon.com"
+Repository = "https://github.com/hesperon/rwml"
+Issues = "https://github.com/hesperon/rwml/issues"
+
+[project.optional-dependencies]
+sarima = ["statsmodels"]
+bench = ["pandas", "pyarrow", "scipy", "matplotlib"]
+dev = ["pytest", "statsmodels", "pandas", "pyarrow", "scipy", "matplotlib"]
+# the release environment of the documented outputs (requirements-release.txt): pip install ".[release]"
+release = ["torch==2.15.0", "numpy==2.5.5", "statsmodels==0.15.0", "pmdarima==2.1.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rwml = ["bench/*.json", "bench/reproduce/data/*.json"]
+
+[tool.setuptools.exclude-package-data]
+"*" = ["*.bak_pre*", "*.pyc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: paper reproduction, excluded from the default run",
+           "bitexact: exact comparison with outputs stored on the release machine; excluded from the default run, run there before a release (pytest -m bitexact)"]
+addopts = "-m 'not slow and not bitexact'"

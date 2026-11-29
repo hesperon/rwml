@@ -1,0 +1,6 @@
+# The release environment (rwml 1.0): every code-page output and demo number was produced with exactly these
+# versions (CPU, Python 3.12.3). Other versions run rwml too, with other digits of the same kind.
+torch==2.15.0
+numpy==2.5.5
+statsmodels==0.15.0
+pmdarima==2.1.1
