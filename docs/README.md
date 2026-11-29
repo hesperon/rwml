@@ -23,6 +23,7 @@ Confirmations of the 1.0 methods:
 - [M4 + FRED-MD, 709 series: the `RWLSTM()` protocol](protocol/rw_lstm.md)
 - [M4 + pedestrian counts, 675 series: the `CorrectorLSTM()` protocol](protocol/corrector_lstm.md)
 - [Package check: `RWLSTM` against the batched trainer of the confirmations](protocol/package_check.md)
+- [Can a model over-write its data? 700 fresh series, 11 claims, 10 hold](protocol/overwriting.md)
 
 Benchmark pages and earlier pre-registrations:
 
