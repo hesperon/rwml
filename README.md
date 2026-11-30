@@ -2,6 +2,7 @@
 
 [![tests](https://github.com/hesperon/rwml/actions/workflows/tests.yml/badge.svg)](https://github.com/hesperon/rwml/actions/workflows/tests.yml)
 [![PyPI](https://img.shields.io/pypi/v/rwml)](https://pypi.org/project/rwml/)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hesperon/rwml/blob/main/examples/quickstart.ipynb)
 
 Developed by [Hesperon AI](https://hesperon.com). Source: [github.com/hesperon/rwml](https://github.com/hesperon/rwml).
 
@@ -15,6 +16,10 @@ families (convolutional networks, decision trees and more) will be added as each
 training data with faults (outages, spikes, stuck values): on real building meters and on series with injected
 faults, the confirmed methods lowered the error of the same LSTM by 8% to 43% on average, and by up to 95% on single
 series (see "Results").
+
+## Try it in two minutes
+
+[Open the quickstart in Colab](https://colab.research.google.com/github/hesperon/rwml/blob/main/examples/quickstart.ipynb): a series with faulty training values, trained with writing on and off, then the same on your own CSV. It runs on a free Colab CPU; your data stays in your session.
 
 ## Install
 
